@@ -65,8 +65,9 @@ void setup() {
 void loop() {
   getPulses();
   getVoltage();
-  Serial.print("Volts: ");Serial.println(volts); 
+  Serial.print("Volts: ");Serial.println(volts);
   if(ch5Val > 1700) {
+    lightsOn();
     runMaps();
     Serial.print("Ch2:");Serial.print(ch2MapSmooth);
     Serial.print("Ch2 Inv:");Serial.println(ch2MapInvSmooth);
@@ -75,7 +76,7 @@ void loop() {
     Serial.print("Ch6:");Serial.println(ch6Val);
   }
   else{
-    //lights blink
+    lightsOff();
   }
   // Serial.print("Ch2:");Serial.print(ch2MapSmooth);
   // Serial.print("Ch2 Inv:");Serial.print(ch2MapInvSmooth);
