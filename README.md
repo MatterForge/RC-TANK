@@ -1,7 +1,7 @@
 # RC TANK
 
 ### Created By: The Matter Forge
-#### **Date:** 12/2022
+#### PROJECT PERIOD: 06/2022 - 12/2022
 
 <img src="photos/showcase.jpg" width="50%">
 
